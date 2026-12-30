@@ -56,4 +56,4 @@ Pieza: **Jifrex Estudio**, 2026. A partir de *Guernica*, de Pablo Picasso (1937)
 Algunas ideas vienen del curso de historia del arte de Ter, en Focusarte.
 Los modelos que leen el cuerpo (`mcp_server/modelos/`) son de Google MediaPipe, con licencia Apache 2.0.
 
-Puedes descargarla y activarla para uso personal. Para exhibirla, modificarla o usarla en otro proyecto, escríbenos antes. Todos los derechos reservados.
+Puedes descargarla y activarla para uso personal. Para exhibirla, modificarla o usarla en otro proyecto, escríbenos antes a [contacto@jifrex.com](mailto:contacto@jifrex.com). Todos los derechos reservados.
